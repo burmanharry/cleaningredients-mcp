@@ -1,6 +1,6 @@
 {
   "name": "cleaningredients",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "CleanIngredients remote MCP server for botanical extract sourcing. Search 16 China-origin botanical markets, read public supplier research and evidence coverage, calculate landed cost and cost per active gram, and draft RFQ briefs with no API key.",
   "author": {
     "name": "Harry Burman",

@@ -1,6 +1,6 @@
 {
   "name": "cleaningredients",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Public-evidence botanical extract sourcing directory, supplier research, landed-cost and active-cost calculators, and RFQ drafting over MCP.",
   "mcpServers": {
     "cleaningredients": {
