@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cleaningredients": {
+      "type": "http",
+      "url": "https://cleaningredients.co/api/mcp"
+    }
+  }
+}

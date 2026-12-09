@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these CleanIngredients datasets or methodology in research, reporting, or software, please cite this release and link to https://cleaningredients.co/research/datasets."
+title: "CleanIngredients Open Datasets: FDA 21 CFR 111 Warning Letters and Botanical Sourcing Evidence Coverage"
+type: dataset
+authors:
+  - family-names: Burman
+    given-names: Harry
+    affiliation: CleanIngredients
+url: "https://cleaningredients.co/research/datasets"
+repository-code: "https://github.com/burmanharry/cleaningredients-mcp"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-09"
+keywords:
+  - dietary supplements
+  - FDA warning letters
+  - 21 CFR 111
+  - botanical extracts
+  - certificate of analysis
+  - supply chain transparency
+  - Model Context Protocol

@@ -1,0 +1,26 @@
+{
+  "name": "cleaningredients",
+  "version": "1.0.0",
+  "description": "CleanIngredients remote MCP server for botanical extract sourcing. Search 16 China-origin botanical markets, read public supplier research and evidence coverage, calculate landed cost and cost per active gram, and draft RFQ briefs with no API key.",
+  "author": {
+    "name": "Harry Burman",
+    "email": "hello@cleaningredients.co",
+    "url": "https://cleaningredients.co"
+  },
+  "homepage": "https://cleaningredients.co/developers/mcp",
+  "repository": "https://github.com/burmanharry/cleaningredients-mcp",
+  "privacyPolicyUrl": "https://cleaningredients.co/privacy",
+  "license": "MIT",
+  "keywords": [
+    "botanical-extracts",
+    "dietary-supplements",
+    "procurement",
+    "supply-chain",
+    "coa",
+    "21-cfr-111",
+    "landed-cost",
+    "rfq",
+    "china-sourcing",
+    "mcp"
+  ]
+}

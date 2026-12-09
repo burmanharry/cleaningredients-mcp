@@ -1,0 +1,12 @@
+{
+  "name": "cleaningredients",
+  "version": "1.0.0",
+  "description": "Public-evidence botanical extract sourcing directory, supplier research, landed-cost and active-cost calculators, and RFQ drafting over MCP.",
+  "mcpServers": {
+    "cleaningredients": {
+      "type": "http",
+      "url": "https://cleaningredients.co/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
